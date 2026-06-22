@@ -1,0 +1,14 @@
+1. You are building a 'Undo' feature for a text editor. Every time a user types, the action is saved. When they hit 'Undo', the most recent action must be reverted.Which collection is most appropriate?
+Answer - D. Stack
+
+2.An Emergency Room system needs to manage arriving patients. Patients with life-threatening injuries must be seen before those with minor flu symptoms, regardless of who arrived first. Which structure should you use?
+Answer - D. PriorityQueue
+
+3.You are creating a read-heavy application that stores a list of 1,000,000 products. Users frequently search for products by their index (ID). The list size rarely changes. Which collection offers the best performance?
+Answer - D. ArrayList
+
+4.A music player needs a 'Play Next' and 'Add to Front' feature where songs can be added or removed from both the start and the end of the list very quickly. Which structure is most versatile for this?
+Answer - A. ArrayDeque
+
+5.You are implementing a system that frequently inserts and removes elements from the middle of the list while iterating through it. You want to avoid the cost of shifting elements. Which collection is best?
+Answer - A. LinkedList
